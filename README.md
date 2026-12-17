@@ -1,5 +1,4 @@
-<h1 align="center">MIGUEL FELIPE NAPOLITANO</h1>
-<h2 align="center" style="color: #0DF205;" >WEB DEVELOPER</h2>
+<h1 align="center">MIGUEL FELIPE BUENO NAPOLITANO</h1>
 <br/>
 
 
