@@ -7,31 +7,18 @@
 ##
 
 <div>
-  As a web developer, I'm currently applying my skills working in an agile team on a large web application at SEMEQ.       
-  
-  Added to this, I work as a volunteer at Lacrei Saúde.    
-  
-  At the same time, I am studying a Bachelor's degree in Information Technology at Univesp, which I will finish in June 2025.    
+  I am a Product Owner at SEMEQ, a predictive maintenance company for the industry. I own the product vision and backlog and lead the team, connecting industrial customers, business and engineering.
 
-  I love development because, every day I can learn new things and more and more, Socrates makes sense when he said “I only know that I know nothing”.
+  I started as a full-stack developer, working with Python, Django, JavaScript and Go, and later worked as a Scrum Master before moving into product. That background helps me talk with the technical team, the customer and the business.
+
+  I studied Information Technology at Univesp and I am currently doing a postgraduate degree in Software Engineering at PUC Minas.
+
+  I like to understand the problem before the solution and to organize resources so the team can deliver more. My goal is to keep growing in product management and leadership.
 </div>
 
 <div align="center"> 
   <a href="https://www.linkedin.com/in/miguel-felipe-napolitano-70407776/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
   <a href="https://wa.me/5519991255462" target="_blank"><img src="https://img.shields.io/badge/-Whatsapp-%25D366?style=for-the-badge&logo=Whatsapp&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
-</div> 
-
-## Technologies:
-<div style="display: inline_block" align="center"><br>
-  <img align="center" alt="JavaScript-icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML-icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS-icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="PostgreSQL-icon" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain-wordmark.svg" />
-  <img align="center" alt="Python-icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">  
-  <img align="center" alt="Go-icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg">
-  <img align="center" alt="Django-icon" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg">
-  <img align="center" alt="MongoDb-icon" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg">  
-  <img align="center" alt="Amazon-icon" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" > 
 </div> 
 
 ##
